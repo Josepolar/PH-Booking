@@ -1,0 +1,7 @@
+<svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- T'nalak Diamond Pattern — derived from T'boli weaving geometry -->
+  <path d="M24 0L48 24L24 48L0 24Z" fill="none" stroke="currentColor" stroke-width="0.5"/>
+  <path d="M24 6L42 24L24 42L6 24Z" fill="none" stroke="currentColor" stroke-width="0.5"/>
+  <path d="M24 12L36 24L24 36L12 24Z" fill="none" stroke="currentColor" stroke-width="0.5"/>
+  <path d="M24 18L30 24L24 30L18 24Z" fill="none" stroke="currentColor" stroke-width="0.5"/>
+</svg>

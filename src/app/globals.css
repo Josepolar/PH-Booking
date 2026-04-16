@@ -1,0 +1,157 @@
+@import "tailwindcss";
+
+/* ───────────────────────────────────────────────────────────
+   PH-Booking Design Tokens — "Philippine Brutalist-Minimalism"
+   ─────────────────────────────────────────────────────────── */
+
+/* ── Light Mode: "The Limestone Palette" ── */
+:root {
+  --bg: #F9F7F2;
+  --bg-elevated: #FFFFFF;
+  --text: #1A1A1A;
+  --text-muted: #6B6B6B;
+  --accent-primary: #4A5A3C;
+  --accent-secondary: #B5694D;
+  --border: rgba(0, 0, 0, 0.1);
+  --border-strong: rgba(0, 0, 0, 0.2);
+  --overlay: rgba(249, 247, 242, 0.95);
+}
+
+/* ── Dark Mode: "The Volcanic Night" ── */
+[data-theme="dark"] {
+  --bg: #121212;
+  --bg-elevated: #1A1A1A;
+  --text: #E4E4E4;
+  --text-muted: #8A8A8A;
+  --accent-primary: #C8A96E;
+  --accent-secondary: #7B8FA1;
+  --border: rgba(255, 255, 255, 0.05);
+  --border-strong: rgba(255, 255, 255, 0.12);
+  --overlay: rgba(18, 18, 18, 0.95);
+}
+
+/* ── Tailwind v4 Theme Integration ── */
+@theme inline {
+  --color-bg: var(--bg);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-text: var(--text);
+  --color-text-muted: var(--text-muted);
+  --color-accent: var(--accent-primary);
+  --color-accent-secondary: var(--accent-secondary);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-overlay: var(--overlay);
+
+  --font-serif: var(--font-cormorant);
+  --font-mono: var(--font-jetbrains);
+  --font-body: var(--font-inter);
+}
+
+/* ── Base ── */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: auto;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body), system-ui, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+/* ── Typography Classes ── */
+.heading-display {
+  font-family: var(--font-serif), Georgia, serif;
+  font-weight: 300;
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+
+.label-mono {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.label-mono-sm {
+  font-family: var(--font-mono), monospace;
+  font-size: 0.625rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+/* ── Brutalist Border ── */
+.border-brutal {
+  border: 0.5px solid var(--border);
+}
+
+.border-brutal-strong {
+  border: 0.5px solid var(--border-strong);
+}
+
+/* ── Selection ── */
+::selection {
+  background-color: var(--accent-primary);
+  color: var(--bg);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+}
+
+/* ── Lenis ── */
+html.lenis, html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ── Inky Transition Overlay ── */
+.theme-transition-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+}
+
+/* ── Image Reveal Clip ── */
+.image-reveal-clip {
+  clip-path: inset(100% 0 0 0);
+}
+.image-reveal-clip.revealed {
+  clip-path: inset(0 0 0 0);
+}
+
+/* ── T'nalak Pattern ── */
+.pattern-tnalak {
+  mask-repeat: repeat;
+  mask-size: 40px 40px;
+  -webkit-mask-repeat: repeat;
+  -webkit-mask-size: 40px 40px;
+}

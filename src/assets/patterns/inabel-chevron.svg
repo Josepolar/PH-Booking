@@ -1,0 +1,6 @@
+<svg viewBox="0 0 48 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Inabel Chevron Pattern — derived from Ilocano loom geometry -->
+  <path d="M0 32L24 0L48 32" fill="none" stroke="currentColor" stroke-width="0.5"/>
+  <path d="M6 32L24 6L42 32" fill="none" stroke="currentColor" stroke-width="0.5"/>
+  <path d="M12 32L24 12L36 32" fill="none" stroke="currentColor" stroke-width="0.5"/>
+</svg>
